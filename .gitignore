@@ -1,0 +1,18 @@
+
+# Original large dataset - keep locally
+data/Telco-Customer-Churn.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+churn_env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
